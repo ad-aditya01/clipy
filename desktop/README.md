@@ -10,12 +10,16 @@ in the Windows Start menu, in the menu bar or tray, and in System Settings
 when macOS asks for permissions). You build it yourself from this
 repository. It is built with Tauri 2 (Rust) and a Vite + React window.
 
-Clipy Local is not the Clipy app. The full Clipy app, with share links anyone
-can watch, AI with no keys to manage, search across all your recordings and
-team workspaces, is a separate download at
-[clipy.online/download](https://clipy.online/download). The two can be
-installed side by side.
+Clipy Local is not the full Clipy app. The full Clipy experience, with share
+links anyone can watch, AI with no keys to manage, search across all your
+recordings and team workspaces, is available across platforms:
 
+- **Desktop (macOS and Windows):** [Download Clipy](https://clipy.online/download).
+- **iPhone and iPad:** [Get it on the App Store](https://apps.apple.com/us/app/clipy-ai-screen-recorder/id6836756677).
+- **Android:** [Get it on Google Play](https://play.google.com/store/apps/details?id=online.clipy.android).
+- **Web:** [Open Clipy](https://clipy.online).
+
+Clipy Local and the full Clipy app can be installed side by side.
 ## Build it
 
 You need Rust 1.88 or newer, Node.js 20.19 or newer and pnpm. On macOS, Xcode or
