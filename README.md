@@ -1,15 +1,13 @@
 <p align="center">
-	<img width="150" height="150" src=".github/assets/clipy-logo.png" alt="Clipy logo">
-</p>
-
-<h1 align="center">Clipy</h1>
-
-<p align="center">
-	The open-source, AI-native screen recorder. Let your AI agents watch any video and see your screen.
-</p>
-
-<p align="center">
 	<a href="#give-your-ai-agent-eyes-in-30-seconds">Quick start</a>
+	 |
+	<a href="https://clipy.online/download">Desktop app</a>
+	 |
+	<a href="https://apps.apple.com/us/app/clipy-ai-screen-recorder/id6836756677">iPhone & iPad</a>
+	 |
+	<a href="https://play.google.com/store/apps/details?id=online.clipy.android">Android</a>
+	 |
+	<a href="https://clipy.online">Web app</a>
 	 |
 	<a href="https://clipy.online/docs/clipy-local">Clipy Local docs</a>
 	 |
@@ -18,10 +16,7 @@
 	<a href="https://github.com/clipy-recorder/clipy/discussions">Discussions</a>
 	 |
 	<a href="CONTRIBUTING.md">Contribute</a>
-	 |
-	<a href="https://clipy.online">Website</a>
 </p>
-
 <p align="center">
 	<a href="https://www.npmjs.com/package/@clipy/cli"><img src="https://img.shields.io/npm/v/@clipy/cli?label=%40clipy%2Fcli" alt="npm"></a>
 	<a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue" alt="License: Apache-2.0"></a>
