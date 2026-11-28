@@ -167,17 +167,20 @@ agent the [agent-readable version](https://clipy.online/video/f8lshuommnk5.arec)
 | **Draw on the page while you talk** | **Start from any tab in one click** |
 | <img src=".github/assets/draw-on-page.png" alt="Drawing on a web page during a Clipy recording"> | <img src=".github/assets/start-recording.png" alt="Starting a Clipy recording from the current tab with camera and mic"> |
 
+
 ## Get Clipy
 
 | App | Get it |
 | --- | --- |
-| Desktop app for macOS and Windows | [clipy.online/download](https://clipy.online/download), or build it from this repository (below) |
+| Desktop app for macOS and Windows | [Download Clipy](https://clipy.online/download), or build it from this repository (below) |
+| iPhone and iPad | [Download on the App Store](https://apps.apple.com/us/app/clipy-ai-screen-recorder/id6836756677) |
+| Android | [Get it on Google Play](https://play.google.com/store/apps/details?id=online.clipy.android) |
 | Chrome extension | [Chrome Web Store](https://chromewebstore.google.com/detail/clipy-screen-recorder-for/kpoeghpnpjdaglohmnemgkljahinendl) |
-| iPhone, iPad and Android | [clipy.online/download](https://clipy.online/download) |
 | Command line (macOS, Windows, Linux) | `npm i -g @clipy/cli` |
-| In the browser, nothing to install | [clipy.online](https://clipy.online) |
+| Web app, nothing to install | [Open Clipy](https://clipy.online) |
 
 The full product docs live at [clipy.online/docs](https://clipy.online/docs).
+
 
 ## Record with the Clipy app
 
